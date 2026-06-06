@@ -1,0 +1,13 @@
+.env
+*.duckdb
+*.duckdb.wal
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+dist/
+.DS_Store
+*.log
+.idea/
+.vscode/
